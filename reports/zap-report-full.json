@@ -1,0 +1,839 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.17.0",
+	"@generated": "Tue, 20 Jan 2026 00:12:01",
+	"created": "2026-01-20T00:12:01.422464236Z",
+	"insights":[
+		{
+			"level": "Low",
+			"reason": "Warning",
+			"site": "",
+			"key": "insight.log.error",
+			"description": "ZAP errors logged - see the zap.log file for details",
+			"statistic": "3"
+		},
+		{
+			"level": "Low",
+			"reason": "Warning",
+			"site": "",
+			"key": "insight.log.warn",
+			"description": "ZAP warnings logged - see the zap.log file for details",
+			"statistic": "3"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:3001",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:3001",
+			"key": "insight.endpoint.ctype.text/html",
+			"description": "Percentage of endpoints with content type text/html",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:3001",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:3001",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://kong-gateway:8000",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://kong-gateway:8000",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://kong-gateway:8000",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://kong-gateway:8000",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://mc-clientes:8081",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://mc-clientes:8081",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://mc-clientes:8081",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://mc-clientes:8081",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://mc-clientes:8081",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "5"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "92"
+		},
+		{
+			"level": "Info",
+			"reason": "Exceeded Low",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "7"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.endpoint.method.POST",
+			"description": "Percentage of endpoints with method POST",
+			"statistic": "99"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "2948"
+		},
+		{
+			"level": "Info",
+			"reason": "Exceeded Low",
+			"site": "http://ms-tickets:4000",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "25"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://zone-core:8080",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://zone-core:8080",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://zone-core:8080",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://zone-core:8080",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://zone-core:8080",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "5"
+		}
+	],
+	"site":[ 
+		{
+			"@name": "http://host.docker.internal:3001",
+			"@host": "host.docker.internal",
+			"@port": "3001",
+			"@ssl": "false",
+			"alerts": [ 
+			]
+		},
+		{
+			"@name": "http://ms-tickets:4000",
+			"@host": "ms-tickets",
+			"@port": "4000",
+			"@ssl": "false",
+			"alerts": [ 
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "4",
+							"uri": "http://ms-tickets:4000",
+							"nodeName": "http:\/\/ms-tickets:4000",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "16",
+							"uri": "http://ms-tickets:4000/robots.txt",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "13",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "28",
+							"uri": "http://ms-tickets:4000/robots.txt",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "27",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "7"
+				},
+				{
+					"pluginid": "10021",
+					"alertRef": "10021",
+					"alert": "X-Content-Type-Options Header Missing",
+					"name": "X-Content-Type-Options Header Missing",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
+					"instances":[ 
+						{
+							"id": "54",
+							"uri": "http://ms-tickets:4000",
+							"nodeName": "http:\/\/ms-tickets:4000 ()({query,variables:{}})",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "43",
+							"uri": "http://ms-tickets:4000",
+							"nodeName": "http:\/\/ms-tickets:4000 ()({query})",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "35",
+							"uri": "http://ms-tickets:4000/robots.txt",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt ()({query})",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "62",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml ()({query,variables:{}})",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "32",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml ()({query})",
+							"method": "POST",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>",
+					"otherinfo": "<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p><p>At \"High\" threshold this scan rule will not alert on client or server error responses.</p>",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://owasp.org/www-community/Security_Headers</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "58"
+				},
+				{
+					"pluginid": "50007",
+					"alertRef": "50007-1",
+					"alert": "GraphQL Endpoint Supports Introspection",
+					"name": "GraphQL Endpoint Supports Introspection",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>The GraphQL endpoint has Introspection enabled. Introspection allows clients to query the schema and retrieve detailed information about the fields, types, inputs, etc. supported by the GraphQL endpoint. This may be valuable to an attacker, as it could enable them to craft more targeted queries.</p>",
+					"instances":[ 
+						{
+							"id": "0",
+							"uri": "http://ms-tickets:4000",
+							"nodeName": "http:\/\/ms-tickets:4000 ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "2",
+							"uri": "http://ms-tickets:4000/robots.txt",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "21",
+							"uri": "http://ms-tickets:4000/robots.txt?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "20",
+							"uri": "http://ms-tickets:4000/robots.txt/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "95",
+							"uri": "http://ms-tickets:4000/robots.txt/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "97",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "321",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "323",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "22",
+							"uri": "http://ms-tickets:4000/sitemap.xml?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "24",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "119",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "121",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "382",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "14",
+					"systemic": false,
+					"solution": "<p>Disable Introspection on the GraphQL endpoint.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://spec.graphql.org/October2021/#sec-Introspection</p>",
+					"cweid": "16",
+					"wascid": "15",
+					"sourceid": "35"
+				},
+				{
+					"pluginid": "50007",
+					"alertRef": "50007-2",
+					"alert": "GraphQL Server Implementation Identified",
+					"name": "GraphQL Server Implementation Identified",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>The server is using \"Apollo\", which is a GraphQL implementation for JavaScript, Node.js, and TypeScript.</p>",
+					"instances":[ 
+						{
+							"id": "10",
+							"uri": "http://ms-tickets:4000",
+							"nodeName": "http:\/\/ms-tickets:4000 ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "18597",
+							"uri": "http://ms-tickets:4000/graphql",
+							"nodeName": "http:\/\/ms-tickets:4000\/graphql ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "11",
+							"uri": "http://ms-tickets:4000/robots.txt",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "29",
+							"uri": "http://ms-tickets:4000/robots.txt?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "30",
+							"uri": "http://ms-tickets:4000/robots.txt/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "160",
+							"uri": "http://ms-tickets:4000/robots.txt/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "148",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "483",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "472",
+							"uri": "http://ms-tickets:4000/robots.txt/query/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/robots.txt\/query\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "http://ms-tickets:4000/sitemap.xml",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "34",
+							"uri": "http://ms-tickets:4000/sitemap.xml?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "33",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "168",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query (query)({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "180",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						},
+						{
+							"id": "514",
+							"uri": "http://ms-tickets:4000/sitemap.xml/query/query/query",
+							"nodeName": "http:\/\/ms-tickets:4000\/sitemap.xml\/query\/query\/query ()({query})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Directive \"@skip\" argument \"if\" of type \"Boolean!\" is required, but it was not provided.",
+							"otherinfo": ""
+						}
+					],
+					"count": "15",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "<p>https://github.com/apollographql/apollo-server</p>",
+					"cweid": "205",
+					"wascid": "45",
+					"sourceid": "40"
+				}
+			]
+		},
+		{
+			"@name": "http://zone-core:8080",
+			"@host": "zone-core",
+			"@port": "8080",
+			"@ssl": "false",
+			"alerts": [ 
+			]
+		},
+		{
+			"@name": "http://mc-clientes:8081",
+			"@host": "mc-clientes",
+			"@port": "8081",
+			"@ssl": "false",
+			"alerts": [ 
+			]
+		},
+		{
+			"@name": "http://kong-gateway:8000",
+			"@host": "kong-gateway",
+			"@port": "8000",
+			"@ssl": "false",
+			"alerts": [ 
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "3",
+							"uri": "http://kong-gateway:8000",
+							"nodeName": "http:\/\/kong-gateway:8000",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "5",
+							"uri": "http://kong-gateway:8000/robots.txt",
+							"nodeName": "http:\/\/kong-gateway:8000\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "6",
+							"uri": "http://kong-gateway:8000/sitemap.xml",
+							"nodeName": "http:\/\/kong-gateway:8000\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "3",
+					"systemic": true,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "1"
+				},
+				{
+					"pluginid": "10036",
+					"alertRef": "10036-2",
+					"alert": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+					"name": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>The web/application server is leaking version information via the \"Server\" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>",
+					"instances":[ 
+						{
+							"id": "7",
+							"uri": "http://kong-gateway:8000",
+							"nodeName": "http:\/\/kong-gateway:8000",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "kong/3.5.0",
+							"otherinfo": ""
+						},
+						{
+							"id": "8",
+							"uri": "http://kong-gateway:8000/robots.txt",
+							"nodeName": "http:\/\/kong-gateway:8000\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "kong/3.5.0",
+							"otherinfo": ""
+						},
+						{
+							"id": "9",
+							"uri": "http://kong-gateway:8000/sitemap.xml",
+							"nodeName": "http:\/\/kong-gateway:8000\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "kong/3.5.0",
+							"otherinfo": ""
+						}
+					],
+					"count": "3",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the \"Server\" header or provide generic details.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
+					"cweid": "497",
+					"wascid": "13",
+					"sourceid": "1"
+				}
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

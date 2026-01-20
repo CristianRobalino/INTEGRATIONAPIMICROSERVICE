@@ -1,0 +1,948 @@
+<?xml version="1.0"?>
+<OWASPZAPReport programName="ZAP" version="2.17.0" generated="Tue, 20 Jan 2026 00:12:01" created="2026-01-20T00:12:01.540192371Z">
+	
+		<site name="http://host.docker.internal:3001" host="host.docker.internal" port="3001" ssl="false">
+			<alerts>
+				
+			</alerts>
+		</site>
+	
+	
+		<site name="http://ms-tickets:4000" host="ms-tickets" port="4000" ssl="false">
+			<alerts>
+				
+					<alertitem>
+						<pluginid>10098</pluginid>
+						<alertRef>10098</alertRef>
+						<alert>Cross-Domain Misconfiguration</alert>
+						<name>Cross-Domain Misconfiguration</name>
+						<riskcode>2</riskcode>
+						<confidence>2</confidence>
+						<riskdesc>Medium (Medium)</riskdesc>
+						<confidencedesc>Medium</confidencedesc>
+						<desc>&lt;p&gt;Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://ms-tickets:4000</uri>
+									<nodeName>http://ms-tickets:4000</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+						</instances>
+						<count>5</count>
+						<systemic>true</systemic>
+						<solution>&lt;p&gt;Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).&lt;/p&gt;&lt;p&gt;Configure the &quot;Access-Control-Allow-Origin&quot; HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.&lt;/p&gt;</solution>
+						<otherinfo>&lt;p&gt;The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.&lt;/p&gt;</otherinfo>
+						<reference>&lt;p&gt;https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy&lt;/p&gt;</reference>
+						<cweid>264</cweid>
+						<wascid>14</wascid>
+						<sourceid>7</sourceid>
+					</alertitem>
+				
+				
+					<alertitem>
+						<pluginid>10021</pluginid>
+						<alertRef>10021</alertRef>
+						<alert>X-Content-Type-Options Header Missing</alert>
+						<name>X-Content-Type-Options Header Missing</name>
+						<riskcode>1</riskcode>
+						<confidence>2</confidence>
+						<riskdesc>Low (Medium)</riskdesc>
+						<confidencedesc>Medium</confidencedesc>
+						<desc>&lt;p&gt;The Anti-MIME-Sniffing header X-Content-Type-Options was not set to &apos;nosniff&apos;. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://ms-tickets:4000</uri>
+									<nodeName>http://ms-tickets:4000 ()({query,variables:{}})</nodeName>
+									<method>POST</method>
+									<param>x-content-type-options</param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000</uri>
+									<nodeName>http://ms-tickets:4000 ()({query})</nodeName>
+									<method>POST</method>
+									<param>x-content-type-options</param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt ()({query})</nodeName>
+									<method>POST</method>
+									<param>x-content-type-options</param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml ()({query,variables:{}})</nodeName>
+									<method>POST</method>
+									<param>x-content-type-options</param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml ()({query})</nodeName>
+									<method>POST</method>
+									<param>x-content-type-options</param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</otherinfo>
+								</instance>
+							
+						</instances>
+						<count>5</count>
+						<systemic>true</systemic>
+						<solution>&lt;p&gt;Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to &apos;nosniff&apos; for all web pages.&lt;/p&gt;&lt;p&gt;If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.&lt;/p&gt;</solution>
+						<otherinfo>&lt;p&gt;This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.&lt;/p&gt;&lt;p&gt;At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.&lt;/p&gt;</otherinfo>
+						<reference>&lt;p&gt;https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)&lt;/p&gt;&lt;p&gt;https://owasp.org/www-community/Security_Headers&lt;/p&gt;</reference>
+						<cweid>693</cweid>
+						<wascid>15</wascid>
+						<sourceid>58</sourceid>
+					</alertitem>
+				
+				
+					<alertitem>
+						<pluginid>50007</pluginid>
+						<alertRef>50007-1</alertRef>
+						<alert>GraphQL Endpoint Supports Introspection</alert>
+						<name>GraphQL Endpoint Supports Introspection</name>
+						<riskcode>0</riskcode>
+						<confidence>3</confidence>
+						<riskdesc>Informational (High)</riskdesc>
+						<confidencedesc>High</confidencedesc>
+						<desc>&lt;p&gt;The GraphQL endpoint has Introspection enabled. Introspection allows clients to query the schema and retrieve detailed information about the fields, types, inputs, etc. supported by the GraphQL endpoint. This may be valuable to an attacker, as it could enable them to craft more targeted queries.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://ms-tickets:4000</uri>
+									<nodeName>http://ms-tickets:4000 ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query/query/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence></evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+						</instances>
+						<count>14</count>
+						<systemic>false</systemic>
+						<solution>&lt;p&gt;Disable Introspection on the GraphQL endpoint.&lt;/p&gt;</solution>
+						<otherinfo></otherinfo>
+						<reference>&lt;p&gt;https://spec.graphql.org/October2021/#sec-Introspection&lt;/p&gt;</reference>
+						<cweid>16</cweid>
+						<wascid>15</wascid>
+						<sourceid>35</sourceid>
+					</alertitem>
+				
+				
+					<alertitem>
+						<pluginid>50007</pluginid>
+						<alertRef>50007-2</alertRef>
+						<alert>GraphQL Server Implementation Identified</alert>
+						<name>GraphQL Server Implementation Identified</name>
+						<riskcode>0</riskcode>
+						<confidence>3</confidence>
+						<riskdesc>Informational (High)</riskdesc>
+						<confidencedesc>High</confidencedesc>
+						<desc>&lt;p&gt;The server is using &quot;Apollo&quot;, which is a GraphQL implementation for JavaScript, Node.js, and TypeScript.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://ms-tickets:4000</uri>
+									<nodeName>http://ms-tickets:4000 ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/graphql</uri>
+									<nodeName>http://ms-tickets:4000/graphql ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/robots.txt/query/query/query</uri>
+									<nodeName>http://ms-tickets:4000/robots.txt/query/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query?query=%7B__schema%7Btypes%7Bname+kind+description%7D%7D%7D</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query (query)({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://ms-tickets:4000/sitemap.xml/query/query/query</uri>
+									<nodeName>http://ms-tickets:4000/sitemap.xml/query/query/query ()({query})</nodeName>
+									<method>POST</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Directive &quot;@skip&quot; argument &quot;if&quot; of type &quot;Boolean!&quot; is required, but it was not provided.</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+						</instances>
+						<count>15</count>
+						<systemic>false</systemic>
+						<solution></solution>
+						<otherinfo></otherinfo>
+						<reference>&lt;p&gt;https://github.com/apollographql/apollo-server&lt;/p&gt;</reference>
+						<cweid>205</cweid>
+						<wascid>45</wascid>
+						<sourceid>40</sourceid>
+					</alertitem>
+				
+			</alerts>
+		</site>
+	
+	
+		<site name="http://zone-core:8080" host="zone-core" port="8080" ssl="false">
+			<alerts>
+				
+			</alerts>
+		</site>
+	
+	
+		<site name="http://mc-clientes:8081" host="mc-clientes" port="8081" ssl="false">
+			<alerts>
+				
+			</alerts>
+		</site>
+	
+	
+		<site name="http://kong-gateway:8000" host="kong-gateway" port="8000" ssl="false">
+			<alerts>
+				
+					<alertitem>
+						<pluginid>10098</pluginid>
+						<alertRef>10098</alertRef>
+						<alert>Cross-Domain Misconfiguration</alert>
+						<name>Cross-Domain Misconfiguration</name>
+						<riskcode>2</riskcode>
+						<confidence>2</confidence>
+						<riskdesc>Medium (Medium)</riskdesc>
+						<confidencedesc>Medium</confidencedesc>
+						<desc>&lt;p&gt;Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://kong-gateway:8000</uri>
+									<nodeName>http://kong-gateway:8000</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://kong-gateway:8000/robots.txt</uri>
+									<nodeName>http://kong-gateway:8000/robots.txt</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://kong-gateway:8000/sitemap.xml</uri>
+									<nodeName>http://kong-gateway:8000/sitemap.xml</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>Access-Control-Allow-Origin: *</evidence>
+									<otherinfo>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</otherinfo>
+								</instance>
+							
+						</instances>
+						<count>3</count>
+						<systemic>true</systemic>
+						<solution>&lt;p&gt;Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).&lt;/p&gt;&lt;p&gt;Configure the &quot;Access-Control-Allow-Origin&quot; HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.&lt;/p&gt;</solution>
+						<otherinfo>&lt;p&gt;The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.&lt;/p&gt;</otherinfo>
+						<reference>&lt;p&gt;https://vulncat.fortify.com/en/detail?category=HTML5&amp;subcategory=Overly%20Permissive%20CORS%20Policy&lt;/p&gt;</reference>
+						<cweid>264</cweid>
+						<wascid>14</wascid>
+						<sourceid>1</sourceid>
+					</alertitem>
+				
+				
+					<alertitem>
+						<pluginid>10036</pluginid>
+						<alertRef>10036-2</alertRef>
+						<alert>Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</alert>
+						<name>Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</name>
+						<riskcode>1</riskcode>
+						<confidence>3</confidence>
+						<riskdesc>Low (High)</riskdesc>
+						<confidencedesc>High</confidencedesc>
+						<desc>&lt;p&gt;The web/application server is leaking version information via the &quot;Server&quot; HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.&lt;/p&gt;</desc>
+						<instances>
+							
+								<instance>
+									<uri>http://kong-gateway:8000</uri>
+									<nodeName>http://kong-gateway:8000</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>kong/3.5.0</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://kong-gateway:8000/robots.txt</uri>
+									<nodeName>http://kong-gateway:8000/robots.txt</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>kong/3.5.0</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+							
+								<instance>
+									<uri>http://kong-gateway:8000/sitemap.xml</uri>
+									<nodeName>http://kong-gateway:8000/sitemap.xml</nodeName>
+									<method>GET</method>
+									<param></param>
+									<attack></attack>
+									<evidence>kong/3.5.0</evidence>
+									<otherinfo></otherinfo>
+								</instance>
+							
+						</instances>
+						<count>3</count>
+						<systemic>true</systemic>
+						<solution>&lt;p&gt;Ensure that your web server, application server, load balancer, etc. is configured to suppress the &quot;Server&quot; header or provide generic details.&lt;/p&gt;</solution>
+						<otherinfo></otherinfo>
+						<reference>&lt;p&gt;https://httpd.apache.org/docs/current/mod/core.html#servertokens&lt;/p&gt;&lt;p&gt;https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)&lt;/p&gt;&lt;p&gt;https://www.troyhunt.com/shhh-dont-let-your-response-headers/&lt;/p&gt;</reference>
+						<cweid>497</cweid>
+						<wascid>13</wascid>
+						<sourceid>1</sourceid>
+					</alertitem>
+				
+			</alerts>
+		</site>
+	
+	
+		<insights>
+			
+				<insight>
+					<level>Low</level>
+					<reason>Warning</reason>
+					<site></site>
+					<key>insight.log.error</key>
+					<description>ZAP errors logged - see the zap.log file for details</description>
+					<statistic>3</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Low</level>
+					<reason>Warning</reason>
+					<site></site>
+					<key>insight.log.warn</key>
+					<description>ZAP warnings logged - see the zap.log file for details</description>
+					<statistic>3</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://host.docker.internal:3001</site>
+					<key>insight.code.2xx</key>
+					<description>Percentage of responses with status code 2xx</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://host.docker.internal:3001</site>
+					<key>insight.endpoint.ctype.text/html</key>
+					<description>Percentage of endpoints with content type text/html</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://host.docker.internal:3001</site>
+					<key>insight.endpoint.method.GET</key>
+					<description>Percentage of endpoints with method GET</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://host.docker.internal:3001</site>
+					<key>insight.endpoint.total</key>
+					<description>Count of total endpoints</description>
+					<statistic>1</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://kong-gateway:8000</site>
+					<key>insight.code.4xx</key>
+					<description>Percentage of responses with status code 4xx</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://kong-gateway:8000</site>
+					<key>insight.endpoint.ctype.application/json</key>
+					<description>Percentage of endpoints with content type application/json</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://kong-gateway:8000</site>
+					<key>insight.endpoint.method.GET</key>
+					<description>Percentage of endpoints with method GET</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://kong-gateway:8000</site>
+					<key>insight.endpoint.total</key>
+					<description>Count of total endpoints</description>
+					<statistic>2</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://mc-clientes:8081</site>
+					<key>insight.code.4xx</key>
+					<description>Percentage of responses with status code 4xx</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://mc-clientes:8081</site>
+					<key>insight.endpoint.ctype.application/json</key>
+					<description>Percentage of endpoints with content type application/json</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://mc-clientes:8081</site>
+					<key>insight.endpoint.method.GET</key>
+					<description>Percentage of endpoints with method GET</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://mc-clientes:8081</site>
+					<key>insight.endpoint.total</key>
+					<description>Count of total endpoints</description>
+					<statistic>2</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://mc-clientes:8081</site>
+					<key>insight.response.slow</key>
+					<description>Percentage of slow responses</description>
+					<statistic>5</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.code.2xx</key>
+					<description>Percentage of responses with status code 2xx</description>
+					<statistic>92</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Exceeded Low</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.code.4xx</key>
+					<description>Percentage of responses with status code 4xx</description>
+					<statistic>7</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.endpoint.ctype.application/json</key>
+					<description>Percentage of endpoints with content type application/json</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.endpoint.method.GET</key>
+					<description>Percentage of endpoints with method GET</description>
+					<statistic>1</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.endpoint.method.POST</key>
+					<description>Percentage of endpoints with method POST</description>
+					<statistic>99</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.endpoint.total</key>
+					<description>Count of total endpoints</description>
+					<statistic>2948</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Exceeded Low</reason>
+					<site>http://ms-tickets:4000</site>
+					<key>insight.response.slow</key>
+					<description>Percentage of slow responses</description>
+					<statistic>25</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://zone-core:8080</site>
+					<key>insight.code.4xx</key>
+					<description>Percentage of responses with status code 4xx</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://zone-core:8080</site>
+					<key>insight.endpoint.ctype.application/json</key>
+					<description>Percentage of endpoints with content type application/json</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://zone-core:8080</site>
+					<key>insight.endpoint.method.GET</key>
+					<description>Percentage of endpoints with method GET</description>
+					<statistic>100</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://zone-core:8080</site>
+					<key>insight.endpoint.total</key>
+					<description>Count of total endpoints</description>
+					<statistic>2</statistic>
+				</insight>
+			
+			
+				<insight>
+					<level>Info</level>
+					<reason>Informational</reason>
+					<site>http://zone-core:8080</site>
+					<key>insight.response.slow</key>
+					<description>Percentage of slow responses</description>
+					<statistic>5</statistic>
+				</insight>
+			
+		</insights>
+	
+</OWASPZAPReport>
