@@ -1,0 +1,106 @@
+env:
+  contexts:
+    - name: "Parkin Microservices"
+      urls:
+        - "http://kong-gateway:8000"
+        - "http://mc-clientes:8081"
+        - "http://zone-core:8080"
+        - "http://ms-tickets:4000"
+      includePaths:
+        - "http://kong-gateway:8000/clientes/.*"
+        - "http://kong-gateway:8000/tickets/.*"
+        - "http://kong-gateway:8000/notifications/.*"
+        - "http://kong-gateway:8000/zone/.*"
+        - "http://mc-clientes:8081/.*"
+        - "http://zone-core:8080/.*"
+        - "http://ms-tickets:4000/.*"
+      excludePaths:
+        - ".*logout.*"
+        - ".*signout.*"
+
+  parameters:
+    failOnError: false
+    failOnWarning: false
+    progressToStdout: true
+
+jobs:
+  # Spider para explorar endpoints
+  - type: spider
+    parameters:
+      context: "Parkin Microservices"
+      url: "http://kong-gateway:8000"
+      maxDuration: 10
+      maxDepth: 5
+      maxChildren: 10
+
+  # Spider para mc-clientes directamente
+  - type: spider
+    parameters:
+      context: "Parkin Microservices"
+      url: "http://mc-clientes:8081"
+      maxDuration: 5
+      maxDepth: 3
+
+  # Spider para zone-core
+  - type: spider
+    parameters:
+      context: "Parkin Microservices"
+      url: "http://zone-core:8080"
+      maxDuration: 5
+      maxDepth: 3
+
+  # Spider para ms-tickets (GraphQL)
+  - type: spider
+    parameters:
+      context: "Parkin Microservices"
+      url: "http://ms-tickets:4000"
+      maxDuration: 5
+      maxDepth: 3
+
+  # Escaneo pasivo
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 10
+
+  # Importar OpenAPI de notification-service (corriendo en host)
+  - type: openapi
+    parameters:
+      context: "Parkin Microservices"
+      apiUrl: "http://host.docker.internal:3001/api-docs"
+
+  # Escaneo activo para Kong Gateway
+  - type: activeScan
+    parameters:
+      context: "Parkin Microservices"
+      policy: "API-Minimal"
+      maxRuleDurationInMins: 1
+      maxScanDurationInMins: 5
+
+  # Escaneo GraphQL específico para ms-tickets
+  - type: graphql
+    parameters:
+      endpoint: "http://ms-tickets:4000/graphql"
+      schemaUrl: "http://ms-tickets:4000/graphql"
+      schemaFile: null
+      maxQueryDepth: 5
+
+  # Generación de reportes
+  - type: report
+    parameters:
+      template: "traditional-html"
+      reportDir: "/zap/wrk/reports"
+      reportFile: "zap-report-full"
+      reportTitle: "OWASP ZAP - Parkin Microservices Security Report"
+      reportDescription: "Análisis de seguridad DAST para arquitectura de microservicios"
+
+  - type: report
+    parameters:
+      template: "traditional-json"
+      reportDir: "/zap/wrk/reports"
+      reportFile: "zap-report-full"
+
+  - type: report
+    parameters:
+      template: "traditional-xml"
+      reportDir: "/zap/wrk/reports"
+      reportFile: "zap-report-full"
